@@ -1,0 +1,6 @@
+{
+  "name": "Wentix Project Hub",
+  "description": "Plataforma interna de Wentix para controlar proyectos, clientes, avances, pagos y reportes automáticos con IA, con grabadora de audio directo integrada para omitir WhatsApp/Telegram.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
